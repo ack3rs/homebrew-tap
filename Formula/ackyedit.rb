@@ -2,7 +2,6 @@
 class Ackyedit < Formula
   desc "Small modeless terminal text editor in the style of MS-DOS EDIT"
   homepage "https://github.com/ack3rs/ackyEdit"
-  version "1.0.0"
   license "MIT"
 
   on_macos do
