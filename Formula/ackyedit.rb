@@ -6,23 +6,23 @@ class Ackyedit < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ack3rs/ackyEdit/releases/download/v1.0.0/ackyedit-v1.0.0-darwin-arm64.tar.gz"
-      sha256 "43746a5f8f3c928b4657f361ed5317b8f63581ee5928b8ae1b88fff28dfce54a"
+      url "https://github.com/ack3rs/ackyEdit/releases/download/v1.1.0/ackyedit-v1.1.0-darwin-arm64.tar.gz"
+      sha256 "685065695914cdd4594602146104be755210e15cf414fe1a768198b0f8d95f22"
     end
     on_intel do
-      url "https://github.com/ack3rs/ackyEdit/releases/download/v1.0.0/ackyedit-v1.0.0-darwin-amd64.tar.gz"
-      sha256 "4d3ad4a87e32aa94cf676bf2fd023f3c7cd75117d72c344e740b9d8b72ded26f"
+      url "https://github.com/ack3rs/ackyEdit/releases/download/v1.1.0/ackyedit-v1.1.0-darwin-amd64.tar.gz"
+      sha256 "a8f3c4353e95851adaa58241fec493c8261e020568feb834c6b80aa879ad90b5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ack3rs/ackyEdit/releases/download/v1.0.0/ackyedit-v1.0.0-linux-arm64.tar.gz"
-      sha256 "558aa3a8bd39689c2f80c07594e124360dd6647b381352f0a80e7da17f2ad6ac"
+      url "https://github.com/ack3rs/ackyEdit/releases/download/v1.1.0/ackyedit-v1.1.0-linux-arm64.tar.gz"
+      sha256 "43dc33c75839a63ef035e1303d5f136d97675588171109e40e607788161551e4"
     end
     on_intel do
-      url "https://github.com/ack3rs/ackyEdit/releases/download/v1.0.0/ackyedit-v1.0.0-linux-amd64.tar.gz"
-      sha256 "889a2ceb0d79631d0ef050b15c6b9a3cbd98382397d447d896bdf295ae48753a"
+      url "https://github.com/ack3rs/ackyEdit/releases/download/v1.1.0/ackyedit-v1.1.0-linux-amd64.tar.gz"
+      sha256 "e16e682574b8b0705b9be817afda5b8481c3968179ac0abc47318e7b1870f311"
     end
   end
 
