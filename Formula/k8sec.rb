@@ -2,28 +2,28 @@
 class K8sec < Formula
   desc "TUI for editing Kubernetes Secrets as plain KEY=VALUE text"
   homepage "https://github.com/SpaceTent/k8sec"
-  version "0.0.5"
+  version "0.0.6"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/SpaceTent/k8sec/releases/download/v0.0.5/k8sec-v0.0.5-darwin-arm64.tar.gz"
-      sha256 ""
+      url "https://github.com/SpaceTent/k8sec/releases/download/v0.0.6/k8sec-v0.0.6-darwin-arm64.tar.gz"
+      sha256 "12ceba7cab546c7011598089279980bf79d921a79d930d71990e1e3cf36720cc"
     end
     on_intel do
-      url "https://github.com/SpaceTent/k8sec/releases/download/v0.0.5/k8sec-v0.0.5-darwin-amd64.tar.gz"
-      sha256 ""
+      url "https://github.com/SpaceTent/k8sec/releases/download/v0.0.6/k8sec-v0.0.6-darwin-amd64.tar.gz"
+      sha256 "0e9047c8cef5bcddef2b5ee8ee80f3bfb62506bfbe98a98f0315feb213e899d1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/SpaceTent/k8sec/releases/download/v0.0.5/k8sec-v0.0.5-linux-arm64.tar.gz"
-      sha256 ""
+      url "https://github.com/SpaceTent/k8sec/releases/download/v0.0.6/k8sec-v0.0.6-linux-arm64.tar.gz"
+      sha256 "9a23fe6e0b0b5ca5a7312eabe34cb6e30b8217ad3609d0dcfa326c04e1cd47d0"
     end
     on_intel do
-      url "https://github.com/SpaceTent/k8sec/releases/download/v0.0.5/k8sec-v0.0.5-linux-amd64.tar.gz"
-      sha256 ""
+      url "https://github.com/SpaceTent/k8sec/releases/download/v0.0.6/k8sec-v0.0.6-linux-amd64.tar.gz"
+      sha256 "da09fb9093d45f00fb9624dc7dc9d4da76856d701e55622630a9023b7398eca7"
     end
   end
 
