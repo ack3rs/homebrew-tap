@@ -1,7 +1,7 @@
 # Written by scripts/homebrew.sh in https://github.com/ack3rs/ackyDevelop for each release; don't edit by hand.
 cask "ackydevelop" do
-  version "1.0.4"
-  sha256 "fa8b106ca0d14a5ac03df0f3ad85530516041b804e7ee00159c20aec43d10c44"
+  version "1.0.5"
+  sha256 "61c9d019d146b3b078607325d97a624afd198db3216be0f535cba5cd612dd1b1"
 
   url "https://github.com/ack3rs/ackyDevelop/releases/download/v#{version}/ackyDevelop-#{version}-macos-arm64.zip"
   name "ackyDevelop"
